@@ -1,0 +1,171 @@
+/* 🌈 BACKGROUND */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    min-height: 100vh;
+}
+
+/* 🌟 GLASS CARD */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* 🔝 NAVBAR */
+.navbar {
+    background: rgba(0,0,0,0.6) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* 🧾 INPUTS */
+input, select {
+    border-radius: 10px !important;
+    border: none !important;
+    padding: 10px !important;
+}
+
+/* 🎯 BUTTONS */
+.btn {
+    border-radius: 30px !important;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* 📊 TABLE */
+.table {
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #6c5ce7;
+    color: white;
+}
+
+/* 🔤 HEADINGS */
+h2, h3, h4 {
+    color: #fff;
+}
+
+/* 🔗 LINKS */
+a {
+    color: #a29bfe;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #fff;
+}
+
+/* 📱 MOBILE FIX */
+@media(max-width: 768px){
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #87CEEB, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0077b6;
+    color: white;
+    padding: 15px 30px;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin: 0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th, .table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.table th {
+    background: #0077b6;
+    color: white;
+}
+
+.add-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    background: #00b894;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.add-btn:hover {
+    background: #019875;
+}
+
+.input-group {
+    margin-bottom: 15px; /* spacing between fields */
+    position: relative;
+}
+
+.password-group input {
+    padding-right: 40px; /* space for icon */
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
